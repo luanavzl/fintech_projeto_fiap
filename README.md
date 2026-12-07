@@ -21,8 +21,4 @@ tailwind.config.js      -> cores e fontes da identidade visual
 - **Desktop/tablet:** menu lateral e tabela de transações.
 - **Mobile:** menu inferior fixo e transações em cartões.
 
-## Como recompilar o CSS (opcional)
-```
-npm install -D tailwindcss@3
-npx tailwindcss -c tailwind.config.js -i css/style.css -o css/output.css --minify
-```
+
